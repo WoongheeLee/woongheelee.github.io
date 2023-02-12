@@ -88,33 +88,6 @@ publications2:
         authors: Kim, Younghoon, Woonghee Lee, and Keonwoo Kim
         conference: "In 2017 39th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), pp. 2736-2739. IEEE, 2017."
 
-projects:
-    title: ADDITIONAL EXPERIENCE
-    intro: >
-      You can list your side projects in this
-      section. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-      Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
-    assignments:
-      - title: Velocity
-        link: "#hook"
-        tagline: "A responsive website template designed to help startups promote, market and sell their products."
-
-      - title: DevStudio
-        link: "#"
-        tagline: "A responsive website template designed to help web developers/designers market their services."
-
-      - title: Tempo
-        link: "#"
-        tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
-
-      - title: Atom
-        link: "#"
-        tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
-
-      - title: Delta
-        link: "#"
-        tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
-
 # career-profile:
 #     title: Career Profile
 #     summary: |
@@ -153,63 +126,125 @@ education:
 experiences:
     title: Teaching Experiences
     info:
-      - role: Lead Developer
-        time: 2015 - Present
-        company: Startup Hubs, San Francisco
+      - role: Lecturer
+        time: Spring 2022 - Present
+        company: Hanyang University ERICA Campus
         details: |
-          Describe your role here lorem ipsum dolor sit amet, consectetuer
-          adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
-          Cum sociis natoque penatibus et magnis dis parturient montes,
-          nascetur ridiculus mus. Donec quam felis, ultricies nec,
-          pellentesque eu, pretium quis, sem. Nulla consequat massa quis
-          enim. Donec pede justo. Sed ut perspiciatis unde omnis iste natus
-          error sit voluptatem accusantium doloremque laudantium, totam rem
-          aperiam, eaque ipsa quae ab illo inventore veritatis et quasi
-          architecto beatae vitae dicta sunt explicabo.
-            - Bullet point
-            - Bullet point
-      - role: Senior Software Engineer
-        time: 2014 - 2015
-        company: Google, London
+            Logical Foundations of Programming
+            
+            - a course for students who major in computer science to help translation of natural language into logical language which can be understood by computer
+            - taught first-order logica which is the logical language as well as proof skills of problems written in first-order logic
+      - role: Lecturer
+        time: Spring 2020
+        company: Hanyang University ERICA Campus
         details: |
-          Describe your role here lorem ipsum dolor sit amet, consectetuer
-          adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
-          Cum sociis natoque penatibus et magnis dis parturient montes,
-          nascetur ridiculus mus. Donec quam felis, ultricies nec,
-          pellentesque eu, pretium quis, sem.
-            - Bullet point
-            - Bullet point
-      - role: UI Developer
-        time: 2012 - 2014
-        company: Amazon, London
+            Artificiall Intelligence and Future Society
+            
+            - a course for STEM students to learn Python and machine learning algorithms as well as corresponding frameworks
+      - role: Teaching assistant
+        time: "#"
+        company: Hanyang University ERICA Campus
         details: |
-          Describe your role here lorem ipsum dolor sit amet, consectetuer
-          adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
-          Cum sociis natoque penatibus et magnis dis parturient montes,
-          nascetur ridiculus mus. Donec quam felis, ultricies nec,
-          pellentesque eu, pretium quis, sem.
-            - Bullet point
-            - Bullet point
+            class names
+            
+            - Logical Foundations of Programming
+            - Big Data Processing
+            - Data Base
+            
+experiences2:
+    title: Additional experience
+    info:
+        - role: "참여 연구원"
+          time: "Jan. 2022 - Dec. 2022"
+          company: "협약기관: (주) 메디밸류"
+          details: | 
+              딥러닝 기반 치과재료구매 온라인상점 검색 시스템
+              
+                - 관계형 데이터베이스 기반 검색 시스템으로부터, NoSQL 기반 검색 엔진 ElasticSearch 사용을 위한 메뉴얼 작성과 사용자의 검색 시나리오에 따른 쿼리 작성
+                - 멀티모달 데이터를 이용한 텍스트문 요약 연구 (언더리뷰)
+            
+            
+        - role: 연구 보조원
+          time: Aug. 2020 - Jul. 2021
+          company: "협약기관: 정보통신기획평가원"
+          details: |
+              동대문 패션 브랜드 샵들과 API 연동된, 동남아시아 타겟 인공지능 패션/스타일 추천 플랫폼의 개발
+              
+                - 소셜 네트워크 상 패션 이미지 데이터 수집 및 전처리
+            
+        - role: 참여 연구원
+          time: Jun. 2018 - Dec. 2020
+          company: "협약기관: 서울대학교"
+          details: |
+              웹스케일 거대 복잡형 데이터 통합 및 추론 원천기술 개발
+              
+                - 시계열 데이터에서 발생하는 결측 데이터의 특성 예측과 생성을 위한 심층 대립 생성 모델 연구
+                
+        - role: 참여 연구원
+          time: Oct. 2015 - Sep. 2018
+          company: "협약기관: (주)케이디티"
+          details: |
+              태양광발전 운영효율 향상을 위한 통합관리 시스템 개발
+              
+                - 딥러닝 기술을 이용한 태양광 발전량 예측 연구로 국제 저널 출판
+                - 태양광 설비 A/S출장을 위하여, 서버 상에서 최단 경로 근사 해를 사용자에게 반환해주는 API 개발
+                - 한정 된 예산 최적화 길찾기 연구로 국내 저널 출판
+                
+        - role: 참여 연구원
+          time: Dec. 2015 - Nov. 2017
+          company: "협약기관: 삼성전자(주)"
+          details: |
+              (삼성미래)정보 네트워크에서의 정보 이동 경로 및 출처 추적
+              
+                - 소셜 네트워크 상에서 가장 고밀도 부분 네트워크를 찾아내는 알고리즘
+                - 맵리듀스를 이용한 상기 연구 국내 저널 출판
+                - 상기 알고리즘을 이용한 시각화 인터페이스 개발
+          
+          
+# projects:
+#     title: ADDITIONAL EXPERIENCE
+#     intro: >
 
+#     assignments:
+#       - title: 딥러닝 기반 치과재료구매 온라인상점 검색 시스템
+#         link: "#"
+#         tagline: "과제"
+
+#       - title: DevStudio
+#         link: "#"
+#         tagline: "A responsive website template designed to help web developers/designers market their services."
+
+#       - title: Tempo
+#         link: "#"
+#         tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
+
+#       - title: Atom
+#         link: "#"
+#         tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
+
+#       - title: Delta
+#         link: "#"
+#         tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
 
 oss:
     title: Grants And Awards
     intro: >
-      You can list your open source software contributions in this
-      section. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-      Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
+
     contributions:
-      - title: Tempo
-        link: "#"
-        tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
-
-      - title: Atom
-        link: "#"
-        tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
-
-      - title: Delta
-        link: "#"
-        tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
+      - title: "Feb. 2023"
+        tagline: 박사학위 우수논문상, 한양대학교, 대한민국
+      - title: "2018"
+#         link: "#"
+        tagline: Research assitant scholarship, Hanyang University, Korea
+        
+      - title: "2016 - 2018"
+        tagline: Brain Korea 21 Plus scholarship, Hanyang University, Korea
+        
+      - title: "Jun. 2016"
+        tagline: 최우수논문상, 한국정보과학회, 제주, 대한민국
+        
+      - title: "2015 - 2017"
+        tagline: HY-iN scholarship, Hanyang University, Korea
 
 
 skills:
