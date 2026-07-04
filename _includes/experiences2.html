@@ -9,6 +9,12 @@
     {{ experiences2.title }}
   </h2>
 
+  {% if experiences2.intro %}
+  <div class="intro">
+    {{ experiences2.intro | markdownify }}
+  </div><!--//intro-->
+  {% endif %}
+
   {% for experience in experiences2.info %}
   <div class="item">
 
