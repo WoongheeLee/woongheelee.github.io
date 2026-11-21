@@ -7,7 +7,7 @@ sidebar:
     education: True # set to False if you want education in main section instead of in sidebar
 
     # Profile information
-    name: 이웅희 (Lee, Woonghee)
+    name: Woonghee Lee
     tagline: Ph.D.
     avatar: myprofile2.jpg  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
@@ -134,7 +134,7 @@ education:
         details: |
             - Thesis: Robust Deep Learning-based Computer-aided Diagnosis Against Erroneous Data (best paper award)
             - Advisor: Prof. Younghoon Kim
-      - degree: BSc in Industrial Management & Engineering
+      - degree: BSc in Industrial & Management Engineering
         university: Hanyang University ERICA Campus
         time: Aug. 2015
 
@@ -183,34 +183,34 @@ experiences4:
             - AI Agent-Based Research Tools: From Background to Cases
       - role: Invited Lecturer
         time: "Jun. 12th, 2025"
-        company: "국립중앙의료원 (National Medical Center)"
+        company: "National Medical Center"
         details: |
-            - 강의 주제: ChatGPT를 활용한 학술연구 분석
+            - Topic: Academic Research Analysis Using ChatGPT
       - role: Invited Lecturer
         time: "Apr. 30th, 2025"
         company: "Hanyang University ERICA Campus"
         details: |
-            - 강의 주제: 생성형 AI의 업무 활용법
-      - role: Invited Lecturer 
+            - Topic: How to Use Generative AI at Work
+      - role: Invited Lecturer
         time: "Apr. 30th, 2025"
-        company: "국립중앙의료원 (National Medical Center)"
-        details: | 
-            - 강의 내용: 디지털 보건행정과 생성형 AI활용법
-            - 발표 슬라이드: [<i><u>PDF 다운로드</u></i>](https://raw.githubusercontent.com/WoongheeLee/woongheelee.github.io/master/downloads/nmc250430.pdf)
-      - role: Internal Seminar Speaker 
-        time: "Feb. 5th, 2025" 
+        company: "National Medical Center"
+        details: |
+            - Topic: Digital Health Administration and How to Use Generative AI
+            - Slides: [<i><u>PDF (Korean)</u></i>](https://raw.githubusercontent.com/WoongheeLee/woongheelee.github.io/master/downloads/nmc250430.pdf)
+      - role: Internal Seminar Speaker
+        time: "Feb. 5th, 2025"
         company: "Korea Institute of Energy Research"
-        details: | 
-            - 발표 주제: 딥러닝의 발전사: 인공 시각·언어 지능에서 AI 에이전트로
-            - 주요 내용: 딥러닝 모델의 발전사, Vision/Language 모델 구조 비교, 멀티모달 AI와 에이전트형 AI의 미래 전망
+        details: |
+            - Topic: The History of Deep Learning: From Artificial Vision and Language Intelligence to AI Agents
+            - Overview: History of deep learning models, comparison of vision and language model architectures, and the outlook for multimodal AI and agentic AI
       - role: Invited Lecturer
         time: "Jul. 12th, 2024"
-        company: "Korea Society of Computer Information"
-        details: | 
+        company: "Korea Society of Computer and Information"
+        details: |
             Keynote II
 
-            - 발표 주제: [거대 언어 모델의 논리 추론 능력 평가와 향상](https://conference-2024-02.ksci.re.kr/)
-            - 발표 슬라이드: [<i><u>PDF 다운로드</u></i>](https://raw.githubusercontent.com/WoongheeLee/woongheelee.github.io/master/downloads/20240712-jeju.pdf)
+            - Topic: [Evaluating and Improving the Logical Reasoning Ability of Large Language Models](https://conference-2024-02.ksci.re.kr/)
+            - Slides: [<i><u>PDF (Korean)</u></i>](https://raw.githubusercontent.com/WoongheeLee/woongheelee.github.io/master/downloads/20240712-jeju.pdf)
 
 
 
@@ -252,61 +252,59 @@ experiences3:
 experiences2:
     title: Project Experience
     intro: |
-      **현재 진행 중인 과제**
+      **Current projects**
 
-      - 에너지 R&D 초융합 AI·계산과학 연구 체계 고도화
-      - 건물·산업공정 자율운전 국산 AI 에이전트 개발 (에너지비용 15% 절감)
-      - 우주발사체용 초고온 내열 세라믹 소재 HUB 구축
-      - AI 기반 에너지 소재 열화 예측 플랫폼 구축
+      - Advancing AI & Computational Science Research System for Energy R&D Convergence
+      - Domestic LLM-Powered Autonomous Operation AI Agent for Building and Industrial Energy Systems Achieving 15% Energy Cost Savings
+      - Establishment of database hub of ultra-high temperature heat-resistant ceramic materials for space launch vehicles based on AI exploration design and full-cycle data management
+      - AI-Enabled Degradation Analysis and Prediction Platform Based on an Advanced Characterization Data Infrastructure for Energy Materials
 
-      등을 수행 중 ([전체 목록 링크](https://dais-research.github.io/#projects))
+      and others ([full list, in Korean](https://dais-research.github.io/#projects))
 
-      아래는 KIER 합류 이전에 수행한 과제입니다.
+      Projects carried out before joining KIER are listed below.
     info:
-        - role: "참여 연구원"
+        - role: Researcher
           time: "Jan. 2022 - Dec. 2022"
-          company: "협약기관: (주) 메디밸류"
-          details: | 
-              딥러닝 기반 치과재료구매 온라인상점 검색 시스템
-              
-                - 관계형 데이터베이스 기반 검색 시스템으로부터, NoSQL 기반 검색 엔진 ElasticSearch 사용을 위한 메뉴얼 작성과 사용자의 검색 시나리오에 따른 쿼리 작성
-            
-            
-        - role: 연구 보조원
+          company: "MediValue Co., Ltd."
+          details: |
+              AI-based Search System for Online Dental Materials Store
+
+                - Designed query templates and user manuals for transition from relational DB to NoSQL-based ElasticSearch.
+
+
+        - role: Research Assistant
           time: Aug. 2020 - Jul. 2021
-          company: "협약기관: 정보통신기획평가원"
+          company: "Institute of Information &amp; Communications Technology Planning &amp; Evaluation (IITP)"
           details: |
-              동대문 패션 브랜드 샵들과 API 연동된, 동남아시아 타겟 인공지능 패션/스타일 추천 플랫폼의 개발
-              
-                - 소셜 네트워크 상 패션 이미지 데이터 수집 및 전처리
-            
-        - role: 참여 연구원
+              Development of an AI Fashion and Style Recommendation Platform for Southeast Asia, Integrated with Dongdaemun Fashion Brand Shops via API
+
+                - Collected and preprocessed fashion image data from social networks.
+
+        - role: Researcher
           time: Jun. 2018 - Dec. 2020
-          company: "협약기관: 서울대학교"
+          company: "Seoul National University"
           details: |
-              웹스케일 거대 복잡형 데이터 통합 및 추론 원천기술 개발
-              
-                - 시계열 데이터에서 발생하는 결측 데이터의 특성 예측과 생성을 위한 심층 대립 생성 모델 연구
-                
-        - role: 참여 연구원
+              Development of Enabling Software Technology for Integration and Inference Using Web-scale Big Complex Type Data
+
+                - Developed GAN-based models for missing data imputation in time-series signals (published in international journal).
+
+        - role: Researcher
           time: Oct. 2015 - Sep. 2018
-          company: "협약기관: (주)케이디티"
+          company: "KDT Co., Ltd."
           details: |
-              태양광발전 운영효율 향상을 위한 통합관리 시스템 개발
-              
-                - 딥러닝 기술을 이용한 태양광 발전량 예측 연구로 국제 저널 출판
-                - 태양광 설비 A/S출장을 위하여, 서버 상에서 최단 경로 근사 해를 사용자에게 반환해주는 API 개발
-                - 한정 된 예산 최적화 길찾기 연구로 국내 저널 출판
-                
-        - role: 참여 연구원
+              The development of an integrated management system for improving the O&M efficiency in PV systems
+
+                - Developed solar power forecasting models using deep learning (international publication).
+                - Implemented API for optimal maintenance route planning under budget constraints (domestic publication).
+
+        - role: Researcher
           time: Dec. 2015 - Nov. 2017
-          company: "협약기관: 삼성전자(주)"
+          company: "Samsung Electronics"
           details: |
-              (삼성미래)정보 네트워크에서의 정보 이동 경로 및 출처 추적
-              
-                - 소셜 네트워크 상에서 가장 고밀도 부분 네트워크를 찾아내는 알고리즘
-                - 맵리듀스를 이용한 상기 연구 국내 저널 출판
-                - 상기 알고리즘을 이용한 시각화 인터페이스 개발
+              (Samsung Future Project) Information Propagation Tracking on Networks
+
+                - Designed algorithms for dense subgraph detection in social networks (domestic journal publication).
+                - Implemented visualization interfaces for information propagation tracking.
           
           
 # projects:
@@ -341,18 +339,18 @@ oss:
     contributions:
       - title: "Feb. 2023"
         link: "https://youtu.be/44F8XGWcE0k"
-        tagline: Ph.D. Outstanding Thesis Award, Hanyang University, Korea (박사학위 우수논문상)
-        
+        tagline: Ph.D. Outstanding Thesis Award, Hanyang University, Korea
+
       - title: "2018"
 #         link: ""
-        tagline: Research assitant scholarship, Hanyang University, Korea
+        tagline: Research assistant scholarship, Hanyang University, Korea
         
       - title: "2016 - 2018"
         tagline: Brain Korea 21 Plus scholarship, Hanyang University, Korea
         
       - title: "Jun. 2016"
         link: "http://m.kiise.or.kr/conference/board/boardview.do?CC=kcc&CS=2016&PARENT_ID=530100&NUM=28"
-        tagline: Best Paper Award, Korean Institute of Information Scientists and Engineers, Jeju, Korea (최우수논문상)
+        tagline: Best Paper Award, Korean Institute of Information Scientists and Engineers, Jeju, Korea
         
       - title: "2015 - 2017"
         tagline: HY-iN scholarship, Hanyang University, Korea
