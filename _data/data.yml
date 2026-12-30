@@ -105,10 +105,11 @@ publications:
 
 publications2:
     title: International Conferences
+    intro: "† Corresponding author"
     papers:
       - title: "Temporal Structural Entropy for Social Event Detection: When, Why, and at What Scale Temporal Information Helps"
         link: "https://doi.org/10.1145/3862322.3863747"
-        authors: Lee, Woonghee, Jaeyoung Lee, and Younghoon Kim
+        authors: Lee, Woonghee†, Jaeyoung Lee, and Younghoon Kim
         conference: "In <em>Proceedings of the Twentieth ACM International Conference on Web Search and Data Mining (WSDM '27)</em>, Findings track. ACM, 2027. (accepted; combined acceptance rate 28.4%: main 15.8%, Findings 12.6%)"
 
       - title: Interactive sleep stage labelling tool for diagnosing sleep disorder using deep learning
@@ -123,8 +124,24 @@ publications2:
         
 publications3:
     title: Domestic Journals &amp; Conferences
+    intro: "† Corresponding author"
     papers: 
         - title: 5 Journal Papers (KCI) & 21 Poster and Oral Presentations (2016-current)
+
+        - title: "Analysis of the Effect of Question Form on Item Discrimination in Knowledge Graph Agent Evaluation"
+          link: "https://dais-research.github.io/en/publications/ksc2026-kg-question-form/"
+          authors: Yoo, Dongwan, Gwangwoo Han, and Woonghee Lee†
+          conference: "<em>KSC 2026 (KIISE)</em>, Undergraduate Paper."
+
+        - title: "Brightness-Band Projection for Residual Silicon Segmentation in C/SiC Composites"
+          link: "https://dais-research.github.io/en/publications/ack2026-csic-si-seg/"
+          authors: Ju, Yunyeong, Seung Yeon Jang, Soo-Hyun Kim, and Woonghee Lee†
+          conference: "<em>Annual Conference of KIPS (ACK) 2026</em>. Industry-Academia-Research Collaboration Excellence Award."
+
+        - title: "Comparing SHAP and CRAFT Across Architectures for PEMFC SEM Images"
+          link: "https://dais-research.github.io/en/publications/kips2026-shap-craft/"
+          authors: Choi, Hyoeun, Woonjae Ruh, Yun Sik Kang, Byeongseon An, and Woonghee Lee†
+          conference: "<em>Annual Symposium of KIPS (ASK) 2026</em>, Undergraduate Track. Bronze Award."
     
 education:
     title: Education & Research Visit
